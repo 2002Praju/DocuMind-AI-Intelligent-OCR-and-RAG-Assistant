@@ -4,4 +4,12 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+    "easyocr>=1.7.2",
+    "huggingface>=0.0.1",
+    "kagglehub>=1.0.2",
+    "openai>=2.47.0",
+    "pillow>=12.3.0",
+    "pytesseract>=0.3.13",
+]
